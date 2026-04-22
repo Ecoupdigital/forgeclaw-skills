@@ -1,5 +1,324 @@
 {
   "version": 1,
-  "generated_at": "2026-04-21T00:00:00Z",
-  "skills": []
+  "generated_at": "2026-04-22T00:30:57.438Z",
+  "skills": [
+    {
+      "id": "arxiv",
+      "name": "arxiv",
+      "description": "Search and retrieve academic papers from arXiv using their free REST API. No API key needed. Search by keyword, author, category, or ID. Combine with web_extract or the ocr-and-documents skill to read full paper content.",
+      "tags": [
+        "Research",
+        "Arxiv",
+        "Papers",
+        "Academic",
+        "Science",
+        "API"
+      ],
+      "source": "hermes",
+      "version": "1.0.0",
+      "license": "MIT",
+      "mcpDeps": [],
+      "bodyUrl": "https://raw.githubusercontent.com/Ecoupdigital/forgeclaw-skills/main/hermes/arxiv/SKILL.md",
+      "hash": "a86d229f4e3150be5c819261df3e97d0d7bdd3e40d57a921e846609e0f5b6017",
+      "size": 10400,
+      "author": "Hermes Agent"
+    },
+    {
+      "id": "codebase-inspection",
+      "name": "codebase-inspection",
+      "description": "Inspect and analyze codebases using pygount for LOC counting, language breakdown, and code-vs-comment ratios. Use when asked to check lines of code, repo size, language composition, or codebase stats.",
+      "tags": [
+        "LOC",
+        "Code Analysis",
+        "pygount",
+        "Codebase",
+        "Metrics",
+        "Repository"
+      ],
+      "source": "hermes",
+      "version": "1.0.0",
+      "license": "MIT",
+      "mcpDeps": [
+        "github"
+      ],
+      "bodyUrl": "https://raw.githubusercontent.com/Ecoupdigital/forgeclaw-skills/main/hermes/codebase-inspection/SKILL.md",
+      "hash": "d71400d1f6ca49bdd5cfc5b36e9c9d27deec0e82f6e08a96428a50f66ca9e8e0",
+      "size": 3944,
+      "author": "Hermes Agent"
+    },
+    {
+      "id": "creative-ideation",
+      "name": "ideation",
+      "description": "Generate project ideas through creative constraints. Use when the user says 'I want to build something', 'give me a project idea', 'I'm bored', 'what should I make', 'inspire me', or any variant of 'I have tools but no direction'. Works for code, art, hardware, writing, tools, and anything that can be made.",
+      "tags": [
+        "Creative",
+        "Ideation",
+        "Projects",
+        "Brainstorming",
+        "Inspiration"
+      ],
+      "source": "hermes",
+      "version": "1.0.0",
+      "license": "MIT",
+      "mcpDeps": [],
+      "bodyUrl": "https://raw.githubusercontent.com/Ecoupdigital/forgeclaw-skills/main/hermes/creative-ideation/SKILL.md",
+      "hash": "a233d4d6be12c2c538651450f73860c791f4c9cbd26ef736d0cc047ce9958fac",
+      "size": 6470,
+      "author": "SHL0MS"
+    },
+    {
+      "id": "github-auth",
+      "name": "github-auth",
+      "description": "Set up GitHub authentication for the agent using git (universally available) or the gh CLI. Covers HTTPS tokens, SSH keys, credential helpers, and gh auth — with a detection flow to pick the right method automatically.",
+      "tags": [
+        "GitHub",
+        "Authentication",
+        "Git",
+        "gh-cli",
+        "SSH",
+        "Setup"
+      ],
+      "source": "hermes",
+      "version": "1.1.0",
+      "license": "MIT",
+      "mcpDeps": [],
+      "bodyUrl": "https://raw.githubusercontent.com/Ecoupdigital/forgeclaw-skills/main/hermes/github-auth/SKILL.md",
+      "hash": "c44c3df6c02209e6365df40816e3fbc9f0ad78b466cc5e2cc67f0d8ae3d5e172",
+      "size": 7874,
+      "author": "Hermes Agent"
+    },
+    {
+      "id": "github-code-review",
+      "name": "github-code-review",
+      "description": "Review code changes by analyzing git diffs, leaving inline comments on PRs, and performing thorough pre-push review. Works with gh CLI or falls back to git + GitHub REST API via curl.",
+      "tags": [
+        "GitHub",
+        "Code-Review",
+        "Pull-Requests",
+        "Git",
+        "Quality"
+      ],
+      "source": "hermes",
+      "version": "1.1.0",
+      "license": "MIT",
+      "mcpDeps": [
+        "github"
+      ],
+      "bodyUrl": "https://raw.githubusercontent.com/Ecoupdigital/forgeclaw-skills/main/hermes/github-code-review/SKILL.md",
+      "hash": "7f1c1298431b88ec6d16a41fcd60858129e17a18f075dcc6a55fb9864037ccf9",
+      "size": 13873,
+      "author": "Hermes Agent"
+    },
+    {
+      "id": "github-issues",
+      "name": "github-issues",
+      "description": "Create, manage, triage, and close GitHub issues. Search existing issues, add labels, assign people, and link to PRs. Works with gh CLI or falls back to git + GitHub REST API via curl.",
+      "tags": [
+        "GitHub",
+        "Issues",
+        "Project-Management",
+        "Bug-Tracking",
+        "Triage"
+      ],
+      "source": "hermes",
+      "version": "1.1.0",
+      "license": "MIT",
+      "mcpDeps": [
+        "github"
+      ],
+      "bodyUrl": "https://raw.githubusercontent.com/Ecoupdigital/forgeclaw-skills/main/hermes/github-issues/SKILL.md",
+      "hash": "9380e141ee3b3c4055a7de6279bd09e0fe2b3d061f6756c58c82bfd858122c37",
+      "size": 9561,
+      "author": "Hermes Agent"
+    },
+    {
+      "id": "github-pr-workflow",
+      "name": "github-pr-workflow",
+      "description": "Full pull request lifecycle — create branches, commit changes, open PRs, monitor CI status, auto-fix failures, and merge. Works with gh CLI or falls back to git + GitHub REST API via curl.",
+      "tags": [
+        "GitHub",
+        "Pull-Requests",
+        "CI/CD",
+        "Git",
+        "Automation",
+        "Merge"
+      ],
+      "source": "hermes",
+      "version": "1.1.0",
+      "license": "MIT",
+      "mcpDeps": [
+        "github"
+      ],
+      "bodyUrl": "https://raw.githubusercontent.com/Ecoupdigital/forgeclaw-skills/main/hermes/github-pr-workflow/SKILL.md",
+      "hash": "1acb4d61a213c37f1ba1d1442eaabc770e5fe7f28254c5616c1c4d89c979f09a",
+      "size": 10299,
+      "author": "Hermes Agent"
+    },
+    {
+      "id": "github-repo-management",
+      "name": "github-repo-management",
+      "description": "Clone, create, fork, configure, and manage GitHub repositories. Manage remotes, secrets, releases, and workflows. Works with gh CLI or falls back to git + GitHub REST API via curl.",
+      "tags": [
+        "GitHub",
+        "Repositories",
+        "Git",
+        "Releases",
+        "Secrets",
+        "Configuration"
+      ],
+      "source": "hermes",
+      "version": "1.1.0",
+      "license": "MIT",
+      "mcpDeps": [
+        "github"
+      ],
+      "bodyUrl": "https://raw.githubusercontent.com/Ecoupdigital/forgeclaw-skills/main/hermes/github-repo-management/SKILL.md",
+      "hash": "1bc3455a7f3138e3cb1eb98e0fe9c40fff9e805b9d529e4d28c938b6d3971c05",
+      "size": 13994,
+      "author": "Hermes Agent"
+    },
+    {
+      "id": "nano-pdf",
+      "name": "nano-pdf",
+      "description": "Edit PDFs with natural-language instructions using the nano-pdf CLI. Modify text, fix typos, update titles, and make content changes to specific pages without manual editing.",
+      "tags": [
+        "PDF",
+        "Documents",
+        "Editing",
+        "NLP",
+        "Productivity"
+      ],
+      "source": "hermes",
+      "version": "1.0.0",
+      "license": "MIT",
+      "mcpDeps": [],
+      "bodyUrl": "https://raw.githubusercontent.com/Ecoupdigital/forgeclaw-skills/main/hermes/nano-pdf/SKILL.md",
+      "hash": "49401716e322f00e2c0ef720c2aa223498939ee7bbf4b1fb46d3b4661a7b6bca",
+      "size": 1689,
+      "author": "community"
+    },
+    {
+      "id": "ocr-and-documents",
+      "name": "ocr-and-documents",
+      "description": "Extract text from PDFs and scanned documents. Use web_extract for remote URLs, pymupdf for local text-based PDFs, marker-pdf for OCR/scanned docs. For DOCX use python-docx, for PPTX see the powerpoint skill.",
+      "tags": [
+        "PDF",
+        "Documents",
+        "Research",
+        "Arxiv",
+        "Text-Extraction",
+        "OCR"
+      ],
+      "source": "hermes",
+      "version": "2.3.0",
+      "license": "MIT",
+      "mcpDeps": [],
+      "bodyUrl": "https://raw.githubusercontent.com/Ecoupdigital/forgeclaw-skills/main/hermes/ocr-and-documents/SKILL.md",
+      "hash": "d7f71720ee891796fe27ca0ff8b602b4d64d7f974513ff4768f91aa97a5ea270",
+      "size": 5603,
+      "author": "Hermes Agent"
+    },
+    {
+      "id": "research-paper-writing",
+      "name": "research-paper-writing",
+      "description": "End-to-end pipeline for writing ML/AI research papers — from experiment design through analysis, drafting, revision, and submission. Covers NeurIPS, ICML, ICLR, ACL, AAAI, COLM. Integrates automated experiment monitoring, statistical analysis, iterative writing, and citation verification.",
+      "tags": [
+        "Research",
+        "Paper Writing",
+        "Experiments",
+        "ML",
+        "AI",
+        "NeurIPS",
+        "ICML",
+        "ICLR",
+        "ACL",
+        "AAAI",
+        "COLM",
+        "LaTeX",
+        "Citations",
+        "Statistical Analysis"
+      ],
+      "source": "hermes",
+      "version": "1.1.0",
+      "license": "MIT",
+      "mcpDeps": [],
+      "bodyUrl": "https://raw.githubusercontent.com/Ecoupdigital/forgeclaw-skills/main/hermes/research-paper-writing/SKILL.md",
+      "hash": "8aff934fa1aa8b14e0de57a24aa427952f357315589386a92e7e9bcabd694b5b",
+      "size": 103753,
+      "author": "Orchestra Research"
+    },
+    {
+      "id": "systematic-debugging",
+      "name": "systematic-debugging",
+      "description": "Use when encountering any bug, test failure, or unexpected behavior. 4-phase root cause investigation — NO fixes without understanding the problem first.",
+      "tags": [
+        "debugging",
+        "troubleshooting",
+        "problem-solving",
+        "root-cause",
+        "investigation"
+      ],
+      "source": "hermes",
+      "version": "1.1.0",
+      "license": "MIT",
+      "mcpDeps": [],
+      "bodyUrl": "https://raw.githubusercontent.com/Ecoupdigital/forgeclaw-skills/main/hermes/systematic-debugging/SKILL.md",
+      "hash": "cc1be672b33c72b3a3fddaf6559fa83ad2a3f7845d02fe62ee2a898e0fe18233",
+      "size": 10753,
+      "author": "Hermes Agent (adapted from obra/superpowers)"
+    },
+    {
+      "id": "test-driven-development",
+      "name": "test-driven-development",
+      "description": "Use when implementing any feature or bugfix, before writing implementation code. Enforces RED-GREEN-REFACTOR cycle with test-first approach.",
+      "tags": [
+        "testing",
+        "tdd",
+        "development",
+        "quality",
+        "red-green-refactor"
+      ],
+      "source": "hermes",
+      "version": "1.1.0",
+      "license": "MIT",
+      "mcpDeps": [],
+      "bodyUrl": "https://raw.githubusercontent.com/Ecoupdigital/forgeclaw-skills/main/hermes/test-driven-development/SKILL.md",
+      "hash": "d3f52ec36922e318c4b8bcaea19d5cd7aee322e0e7140c6e1fbb1d04f264cacf",
+      "size": 9843,
+      "author": "Hermes Agent (adapted from obra/superpowers)"
+    },
+    {
+      "id": "writing-plans",
+      "name": "writing-plans",
+      "description": "Use when you have a spec or requirements for a multi-step task. Creates comprehensive implementation plans with bite-sized tasks, exact file paths, and complete code examples.",
+      "tags": [
+        "planning",
+        "design",
+        "implementation",
+        "workflow",
+        "documentation"
+      ],
+      "source": "hermes",
+      "version": "1.1.0",
+      "license": "MIT",
+      "mcpDeps": [],
+      "bodyUrl": "https://raw.githubusercontent.com/Ecoupdigital/forgeclaw-skills/main/hermes/writing-plans/SKILL.md",
+      "hash": "807064ceb953449ec34a51c35a7b22b3273ea9dc1e95ac6d7c1cf752fae3ad7b",
+      "size": 7517,
+      "author": "Hermes Agent (adapted from obra/superpowers)"
+    },
+    {
+      "id": "youtube-content",
+      "name": "youtube-content",
+      "description": "Fetch YouTube video transcripts and transform them into structured content (chapters, summaries, threads, blog posts). Use when the user shares a YouTube URL or video link, asks to summarize a video, requests a transcript, or wants to extract and reformat content from any YouTube video.\n",
+      "tags": [],
+      "source": "hermes",
+      "version": "1.0.0",
+      "license": "MIT",
+      "mcpDeps": [],
+      "bodyUrl": "https://raw.githubusercontent.com/Ecoupdigital/forgeclaw-skills/main/hermes/youtube-content/SKILL.md",
+      "hash": "472f18c4179b9b120d43c701410b2dc49d8e0e7473a98eadef7d0b621d2f8055",
+      "size": 3347
+    }
+  ]
 }
