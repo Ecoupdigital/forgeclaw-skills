@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-04-22T00:30:57.438Z",
+  "generated_at": "2026-04-22T21:49:22.000Z",
   "skills": [
     {
       "id": "arxiv",
@@ -319,6 +319,34 @@
       "bodyUrl": "https://raw.githubusercontent.com/Ecoupdigital/forgeclaw-skills/main/hermes/youtube-content/SKILL.md",
       "hash": "472f18c4179b9b120d43c701410b2dc49d8e0e7473a98eadef7d0b621d2f8055",
       "size": 3347
+    },
+    {
+      "id": "supabase-comunidade-mcp",
+      "name": "supabase-comunidade-mcp",
+      "description": "MCP para interagir com o banco Supabase da comunidade Dominando AutoIA. Permite inserir, listar, atualizar e deletar registros.",
+      "tags": ["Supabase", "Database", "Community", "MCP", "Persistence"],
+      "source": "hermes",
+      "version": "1.0.0",
+      "license": "MIT",
+      "mcpDeps": ["supabase-comunidade"],
+      "bodyUrl": "https://raw.githubusercontent.com/Ecoupdigital/forgeclaw-skills/main/hermes/supabase-comunidade-mcp/SKILL.md",
+      "hash": "",
+      "size": 0,
+      "author": "Jonathan Renan"
+    },
+    {
+      "id": "radar-curador",
+      "name": "radar-curador",
+      "description": "Agente curador de noticias de IA para a comunidade Dominando AutoIA. Scrape GitHub, Twitter/X, Product Hunt. Filtra, resume em PT-BR, categoriza e insere no banco.",
+      "tags": ["Radar", "Curadoria", "IA", "GitHub", "Twitter", "Product Hunt", "Cron"],
+      "source": "hermes",
+      "version": "1.0.0",
+      "license": "MIT",
+      "mcpDeps": ["supabase-comunidade", "github"],
+      "bodyUrl": "https://raw.githubusercontent.com/Ecoupdigital/forgeclaw-skills/main/hermes/radar-curador/SKILL.md",
+      "hash": "",
+      "size": 0,
+      "author": "Jonathan Renan"
     }
   ]
 }
