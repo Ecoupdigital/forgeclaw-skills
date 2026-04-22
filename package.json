@@ -1,0 +1,13 @@
+{
+  "name": "forgeclaw-skills",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build-index": "bun run scripts/build-index.ts"
+  },
+  "dependencies": {
+    "glob": "^10.0.0",
+    "gray-matter": "^4.0.3"
+  }
+}
