@@ -1,7 +1,118 @@
 {
   "version": 1,
-  "generated_at": "2026-04-22T21:49:22.000Z",
+  "generated_at": "2026-05-19T04:36:55.878Z",
   "skills": [
+    {
+      "id": "asaas",
+      "name": "asaas",
+      "description": "Cobrancas, NFS-e, antecipacao de recebiveis e clientes via API Asaas (gateway de pagamentos brasileiro). Use pra criar cobranca PIX/boleto/cartao, listar pagamentos, emitir nota fiscal de servico, gerenciar clientes (CPF/CNPJ), configurar webhooks de pagamento ou consultar saldo. Cobre tambem subcontas, splits, parcelamentos, links de pagamento e Pix automatico.",
+      "tags": [
+        "billing",
+        "payments",
+        "br",
+        "asaas",
+        "pix",
+        "boleto",
+        "nfse",
+        "fintech"
+      ],
+      "source": "br-pack",
+      "version": "1.0.0",
+      "license": "MIT",
+      "mcpDeps": [],
+      "bodyUrl": "https://raw.githubusercontent.com/Ecoupdigital/forgeclaw-skills/main/br-pack/asaas/SKILL.md",
+      "hash": "05e4b7c7e313a33b56f04900239e876ded96c5c46ed6de42d65aaef63ebdd894",
+      "size": 4031,
+      "author": "EcoUp BR Pack"
+    },
+    {
+      "id": "contaazul",
+      "name": "contaazul",
+      "description": "ERP ContaAzul (gestao financeira para PMEs brasileiras): clientes, fornecedores, vendas, notas fiscais (NF-e/NFS-e), contas a pagar/receber, conciliacao bancaria, contratos e baixas. Use pra integrar caixa/PDV com ERP, sincronizar vendas Shopify/iFood, automatizar emissao de NF, gerar relatorios financeiros ou consultar fluxo de caixa. OAuth2 com refresh token rolling.",
+      "tags": [
+        "erp",
+        "financeiro",
+        "br",
+        "contaazul",
+        "nfe",
+        "nfse",
+        "accounting"
+      ],
+      "source": "br-pack",
+      "version": "1.0.0",
+      "license": "MIT",
+      "mcpDeps": [],
+      "bodyUrl": "https://raw.githubusercontent.com/Ecoupdigital/forgeclaw-skills/main/br-pack/contaazul/SKILL.md",
+      "hash": "812ce725d93c09e726c1d3e9391d4b8084167ab8494449e7b2f6544ca7031545",
+      "size": 4732,
+      "author": "EcoUp BR Pack"
+    },
+    {
+      "id": "ifood",
+      "name": "ifood",
+      "description": "Integracao com Marketplace iFood (Brasil): merchant management, pedidos (orders), catalogo (produtos/cardapio), eventos via polling/webhook, pagamentos e financeiro. Use pra automatizar restaurante/loja no iFood, sincronizar cardapio com PDV/ERP, processar pedidos em tempo real, gerar relatorios de vendas ou disparar acoes em mudancas de status de pedido (PLACED, CONFIRMED, DISPATCHED, DELIVERED, CANCELLED).",
+      "tags": [
+        "delivery",
+        "ifood",
+        "br",
+        "food",
+        "restaurant",
+        "marketplace",
+        "orders"
+      ],
+      "source": "br-pack",
+      "version": "1.0.0",
+      "license": "MIT",
+      "mcpDeps": [],
+      "bodyUrl": "https://raw.githubusercontent.com/Ecoupdigital/forgeclaw-skills/main/br-pack/ifood/SKILL.md",
+      "hash": "9afd9a30a5ea8e73a1ed9d771ac17d891664462278216de097fff42bc25d9e6f",
+      "size": 5307,
+      "author": "EcoUp BR Pack"
+    },
+    {
+      "id": "manychat",
+      "name": "manychat",
+      "description": "API REST do ManyChat (Messenger, Instagram, WhatsApp, SMS, Telegram). Use pra criar/atualizar subscribers (PSID-based), disparar flows automatizados, mandar mensagens (texto/media/cards), buscar custom fields, gerenciar tags e subscribers, integrar com Shopify/HubSpot/Mailchimp via webhook ou API direta. Popular pra chatbots de marketing BR. Plano Pro libera API access.",
+      "tags": [
+        "chatbot",
+        "manychat",
+        "br",
+        "messenger",
+        "whatsapp",
+        "instagram",
+        "automation",
+        "marketing"
+      ],
+      "source": "br-pack",
+      "version": "1.0.0",
+      "license": "MIT",
+      "mcpDeps": [],
+      "bodyUrl": "https://raw.githubusercontent.com/Ecoupdigital/forgeclaw-skills/main/br-pack/manychat/SKILL.md",
+      "hash": "89b88bc74aa0f514a1eecdcd0d7b2bcf489dea49860ce7652961aa0dd1a7fe73",
+      "size": 4974,
+      "author": "EcoUp BR Pack"
+    },
+    {
+      "id": "uazapi",
+      "name": "uazapi",
+      "description": "API nao-oficial de WhatsApp (uazapi.com) para envio/recebimento de mensagens em massa, suporte a grupos, midia (audio/video/imagem/documento), bot multi-instancia, webhooks de eventos. Use pra automatizar atendimento, broadcast, gateway de chatbots, integracao com CRM ou comunicacao com clientes via WhatsApp sem precisar do API oficial Meta Business. Cada instancia mantem uma conexao QR-code com WhatsApp Web.",
+      "tags": [
+        "whatsapp",
+        "br",
+        "messaging",
+        "chatbot",
+        "automation",
+        "uazapi"
+      ],
+      "source": "br-pack",
+      "version": "1.0.0",
+      "license": "MIT",
+      "mcpDeps": [],
+      "bodyUrl": "https://raw.githubusercontent.com/Ecoupdigital/forgeclaw-skills/main/br-pack/uazapi/SKILL.md",
+      "hash": "7eb16650e7c937ed3acf1fbbf84beab6f30727b155d356237a752e4ec8d61dbd",
+      "size": 6115,
+      "author": "EcoUp BR Pack"
+    },
     {
       "id": "arxiv",
       "name": "arxiv",
@@ -219,6 +330,31 @@
       "author": "Hermes Agent"
     },
     {
+      "id": "radar-curador",
+      "name": "radar-curador",
+      "description": "Agente curador de noticias de IA para a comunidade Dominando AutoIA. Executa a cada 6h via cron. Scrape GitHub (repos trending de IA), Twitter/X (feed do Jonathan via x-timeline-scraper), Product Hunt (API GraphQL, tags AI/ML). Filtra, resume em PT-BR, categoriza, atribui score de relevancia e insere no banco via MCP supabase-comunidade.",
+      "tags": [
+        "Radar",
+        "Curadoria",
+        "IA",
+        "GitHub",
+        "Twitter",
+        "Product Hunt",
+        "Cron"
+      ],
+      "source": "hermes",
+      "version": "1.0.0",
+      "license": "MIT",
+      "mcpDeps": [
+        "supabase-comunidade",
+        "github"
+      ],
+      "bodyUrl": "https://raw.githubusercontent.com/Ecoupdigital/forgeclaw-skills/main/hermes/radar-curador/SKILL.md",
+      "hash": "8539522e11bb0ce781c8546cfb4845950f489514fa1930e9dde8ecd5403da093",
+      "size": 5629,
+      "author": "Jonathan Renan"
+    },
+    {
       "id": "research-paper-writing",
       "name": "research-paper-writing",
       "description": "End-to-end pipeline for writing ML/AI research papers — from experiment design through analysis, drafting, revision, and submission. Covers NeurIPS, ICML, ICLR, ACL, AAAI, COLM. Integrates automated experiment monitoring, statistical analysis, iterative writing, and citation verification.",
@@ -246,6 +382,28 @@
       "hash": "8aff934fa1aa8b14e0de57a24aa427952f357315589386a92e7e9bcabd694b5b",
       "size": 103753,
       "author": "Orchestra Research"
+    },
+    {
+      "id": "supabase-comunidade-mcp",
+      "name": "supabase-comunidade-mcp",
+      "description": "MCP para interagir com o banco Supabase da comunidade Dominando AutoIA. Permite inserir, listar, atualizar e deletar registros. Usado por skills que precisam persistir dados na comunidade (radar, cursos, membros).",
+      "tags": [
+        "Supabase",
+        "Database",
+        "Community",
+        "MCP",
+        "Persistence"
+      ],
+      "source": "hermes",
+      "version": "1.0.0",
+      "license": "MIT",
+      "mcpDeps": [
+        "supabase-comunidade"
+      ],
+      "bodyUrl": "https://raw.githubusercontent.com/Ecoupdigital/forgeclaw-skills/main/hermes/supabase-comunidade-mcp/SKILL.md",
+      "hash": "8bade2a575dbac078caaffb2ddebe31c6d89145919779078f1d87ef0cdf22e1f",
+      "size": 2413,
+      "author": "Jonathan Renan"
     },
     {
       "id": "systematic-debugging",
@@ -319,34 +477,6 @@
       "bodyUrl": "https://raw.githubusercontent.com/Ecoupdigital/forgeclaw-skills/main/hermes/youtube-content/SKILL.md",
       "hash": "472f18c4179b9b120d43c701410b2dc49d8e0e7473a98eadef7d0b621d2f8055",
       "size": 3347
-    },
-    {
-      "id": "supabase-comunidade-mcp",
-      "name": "supabase-comunidade-mcp",
-      "description": "MCP para interagir com o banco Supabase da comunidade Dominando AutoIA. Permite inserir, listar, atualizar e deletar registros.",
-      "tags": ["Supabase", "Database", "Community", "MCP", "Persistence"],
-      "source": "hermes",
-      "version": "1.0.0",
-      "license": "MIT",
-      "mcpDeps": ["supabase-comunidade"],
-      "bodyUrl": "https://raw.githubusercontent.com/Ecoupdigital/forgeclaw-skills/main/hermes/supabase-comunidade-mcp/SKILL.md",
-      "hash": "",
-      "size": 0,
-      "author": "Jonathan Renan"
-    },
-    {
-      "id": "radar-curador",
-      "name": "radar-curador",
-      "description": "Agente curador de noticias de IA para a comunidade Dominando AutoIA. Scrape GitHub, Twitter/X, Product Hunt. Filtra, resume em PT-BR, categoriza e insere no banco.",
-      "tags": ["Radar", "Curadoria", "IA", "GitHub", "Twitter", "Product Hunt", "Cron"],
-      "source": "hermes",
-      "version": "1.0.0",
-      "license": "MIT",
-      "mcpDeps": ["supabase-comunidade", "github"],
-      "bodyUrl": "https://raw.githubusercontent.com/Ecoupdigital/forgeclaw-skills/main/hermes/radar-curador/SKILL.md",
-      "hash": "",
-      "size": 0,
-      "author": "Jonathan Renan"
     }
   ]
 }

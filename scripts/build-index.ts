@@ -2,7 +2,7 @@
 /**
  * build-index.ts
  * Generates skills-index.json by reading frontmatter from all SKILL.md files
- * under hermes/ and native/ directories.
+ * under hermes/, native/ and br-pack/ directories.
  *
  * Usage:
  *   bun run scripts/build-index.ts
@@ -20,12 +20,14 @@ import path from 'node:path';
 const REPO_ROOT = new URL('..', import.meta.url).pathname;
 const REPO_RAW = 'https://raw.githubusercontent.com/Ecoupdigital/forgeclaw-skills/main';
 
+type SkillSource = 'hermes' | 'native' | 'br-pack';
+
 interface SkillIndexEntry {
   id: string;
   name: string;
   description: string;
   tags: string[];
-  source: 'hermes' | 'native';
+  source: SkillSource;
   version: string;
   license: string;
   author?: string;
@@ -42,9 +44,15 @@ interface SkillIndex {
   skills: SkillIndexEntry[];
 }
 
+const KNOWN_SOURCES: readonly SkillSource[] = ['hermes', 'native', 'br-pack'] as const;
+
+function isKnownSource(value: string): value is SkillSource {
+  return (KNOWN_SOURCES as readonly string[]).includes(value);
+}
+
 async function buildIndex() {
   // Resolve globs relative to repo root
-  const pattern = '{hermes,native}/*/SKILL.md';
+  const pattern = '{hermes,native,br-pack}/*/SKILL.md';
   const files = await glob(pattern, { cwd: REPO_ROOT, absolute: false });
 
   if (files.length === 0) {
@@ -56,14 +64,25 @@ async function buildIndex() {
     const content = readFileSync(absFile, 'utf8');
     const { data } = matter(content);
 
-    const dir = path.dirname(relFile); // e.g. hermes/github-pr-workflow
+    const dir = path.dirname(relFile); // e.g. hermes/github-pr-workflow or br-pack/asaas
     const parts = dir.split('/');
-    const sourceDir = parts[0] as 'hermes' | 'native'; // hermes | native
+    const dirSource = parts[0];
+    if (!isKnownSource(dirSource)) {
+      throw new Error(`Unknown source directory: ${dirSource} (expected one of: ${KNOWN_SOURCES.join(', ')})`);
+    }
+    // Custom `source:` field in SKILL.md frontmatter wins (lets a skill self-declare br-pack
+    // even if accidentally placed elsewhere); fallback to directory. Validated against known set.
+    const declaredSource = typeof data.source === 'string' && isKnownSource(data.source)
+      ? (data.source as SkillSource)
+      : null;
+    const sourceDir: SkillSource = declaredSource ?? dirSource;
     const id = parts[1]; // skill ID = directory name
 
     const hash = createHash('sha256').update(content).digest('hex');
     const size = Buffer.byteLength(content, 'utf8');
-    const bodyUrl = `${REPO_RAW}/${sourceDir}/${id}/SKILL.md`;
+    // bodyUrl always reflects the on-disk path (dirSource), never the declared override —
+    // that's where the file actually lives in git.
+    const bodyUrl = `${REPO_RAW}/${dirSource}/${id}/SKILL.md`;
 
     // Resolve tags from either flat 'tags' or nested 'metadata.hermes.tags'
     const tags: string[] =
